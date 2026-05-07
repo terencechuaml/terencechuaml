@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Terence Chua 👋
 
-<!--
-**terencechuaml/terencechuaml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔗 Find Me Online
+- 📧 Email: terenceechuaml@gmail.com
 
-Here are some ideas to get you started:
+## About Me
+I'm a career switcher based in Singapore, currently pursuing a course in DevOps and Cloud Support.
+I'm passionate about cloud technologies and building a strong foundation in modern IT infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+*Coming soon — check back later!*
+
+## 🚀 Projects
+*Coming soon — check back later!*
